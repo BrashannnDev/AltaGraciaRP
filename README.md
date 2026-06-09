@@ -4,7 +4,7 @@ Alta Gracia Roleplay. | Servidor Español |
 
 - Hey! Este repositorio practicamente no te sirve de nada... Esto esta protegido legalmente.
 
-- Serivor de RP ER:LC.
+- Servidor de RP ER:LC.
 
 Credits. All servers.
 
